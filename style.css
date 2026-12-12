@@ -526,7 +526,7 @@ html, body {
 
 .shot-wrapper {
   flex: 0 0 210px;
-  height: 375px;
+  height: 465px;
   border-radius: 18px;
   overflow: hidden;
   scroll-snap-align: start;
